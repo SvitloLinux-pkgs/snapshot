@@ -1,0 +1,439 @@
+# Lithuanian translation for snapshot.
+# Copyright (C) 2023 snapshot's COPYRIGHT HOLDER
+# This file is distributed under the same license as the snapshot package.
+# Aurimas Černius <aurisc4@gmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: snapshot main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/snapshot/-/issues\n"
+"POT-Creation-Date: 2025-02-16 15:14+0000\n"
+"PO-Revision-Date: 2025-03-01 22:02+0200\n"
+"Last-Translator: \n"
+"Language-Team: Lithuanian <gnome-lt@lists.akl.lt>\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.5\n"
+
+#: data/org.gnome.Snapshot.desktop.in.in:3
+#: data/resources/org.gnome.Snapshot.metainfo.xml.in.in:7
+#: data/resources/ui/window.ui:4 data/resources/ui/window.ui:11 src/main.rs:24
+msgid "Camera"
+msgstr "Kamera"
+
+#: data/org.gnome.Snapshot.desktop.in.in:4
+#: data/resources/org.gnome.Snapshot.metainfo.xml.in.in:8
+msgid "Take pictures and videos"
+msgstr "Fotografuokite ir filmuokite"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Snapshot.desktop.in.in:10
+msgid "picture;photos;camera;webcam;snapshot;"
+msgstr "paveikslėlis;nuotraukos;kamera;internetinė;"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:17
+#: data/org.gnome.Snapshot.gschema.xml.in:18
+msgid "Default window width"
+msgstr "Numatytasis lango plotis"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:22
+#: data/org.gnome.Snapshot.gschema.xml.in:23
+msgid "Default window height"
+msgstr "Numatytasis lango aukštis"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:27
+msgid "Default window maximized behaviour"
+msgstr "Numatytoji lango išdidinimo veiksena"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:32
+msgid "Play shutter sound"
+msgstr "Groti fotografavimo garsą"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:33
+msgid "Whether to play a shutter sound when taking pictures"
+msgstr "Ar groti fotoaparato garsą fotografuojant"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:37
+msgid "Show composition guidelines"
+msgstr "Rodyti komponavimo gaires"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:38
+msgid "Whether to show composition guidelines when using the camera"
+msgstr "Ar rodyti komponavimo gaires naudojant kamerą"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:42
+msgid "Enable audio recording"
+msgstr "Įjungti garso įrašymą"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:43
+msgid "Whether to record audio when recording video"
+msgstr "Ar įrašyti garsą filmuojant"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:47
+msgid "Countdown timer"
+msgstr "Laikmatis"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:48
+msgid "The duration of the countdown for taking photos, in seconds"
+msgstr "Laikmačio trukmė sekundėmis fotografuojant"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:52
+msgid "Capture mode"
+msgstr "Kameros veiksena"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:53
+msgid "Whether to take pictures or videos"
+msgstr "Fotografuoti ar filmuoti"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:57
+msgid "Picture format"
+msgstr "Paveikslėlio formatas"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:58
+msgid "Whether to save pictures as png or jpeg"
+msgstr "Ar įrašyti paveikslėlius kaip png, ar jpeg"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:62
+msgid "Video format"
+msgstr "Vaizdo įrašo formatas"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:63
+msgid "Whether to save videos as mp4 or webm"
+msgstr "Ar įrašyti vaizdo įrašus kaip mp4, ar webm"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:67
+msgid "Last Camera Used ID"
+msgstr "Paskutinės naudotos kameros ID"
+
+#: data/org.gnome.Snapshot.gschema.xml.in:68
+msgid "An ID representing the last used camera"
+msgstr "ID, nusakantis paskutinę naudotą kamerą"
+
+#: data/resources/org.gnome.Snapshot.metainfo.xml.in.in:10
+msgid "Take pictures and videos on your computer, tablet, or phone."
+msgstr "Fotografuokite ir filmuokite savo kompiuteriu, planšete ar telefonu."
+
+#: data/resources/org.gnome.Snapshot.metainfo.xml.in.in:17
+msgid "Camera's main interface"
+msgstr "Kameros pagrindinė sąsaja"
+
+#: data/resources/org.gnome.Snapshot.metainfo.xml.in.in:21
+msgid "Camera's gallery viewer"
+msgstr "Kameros galerijos peržiūra"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/resources/org.gnome.Snapshot.metainfo.xml.in.in:240
+msgid "The GNOME Project"
+msgstr "GNOME projektas"
+
+#: data/resources/ui/camera.ui:75 data/resources/ui/camera.ui:139
+#: data/resources/ui/camera.ui:545
+msgid "Main Menu"
+msgstr "Pagrindinis meniu"
+
+#: data/resources/ui/camera.ui:84
+msgid "No Camera Found"
+msgstr "Kamera nerasta"
+
+#: data/resources/ui/camera.ui:85
+msgid "Connect a camera device"
+msgstr "Prijungti kameros įrenginį"
+
+#: data/resources/ui/camera.ui:127 data/resources/ui/camera.ui:567
+msgid "Countdown"
+msgstr "Laikmatis"
+
+#: data/resources/ui/camera.ui:164
+msgid "Picture Mode"
+msgstr "Paveikslėlio veiksena"
+
+#: data/resources/ui/camera.ui:170
+msgid "Recording Mode"
+msgstr "Filmavimo veiksena"
+
+#: data/resources/ui/camera.ui:177
+msgid "QR Code Scanning Mode"
+msgstr "QR kodo skenavimo veiksena"
+
+#: data/resources/ui/camera.ui:554
+msgid "Missing Camera Permission"
+msgstr "Trūksta kameros leidimo"
+
+#: data/resources/ui/camera.ui:555
+msgid "Allow camera usage in Settings"
+msgstr "Leiskite naudoti kamerą Nustatymuose"
+
+#. TRANSLATORS this indicates the countdown is disabled
+#: data/resources/ui/camera.ui:570
+msgid "None"
+msgstr "Nėra"
+
+#. TRANSLATORS this is time for a countdown in seconds
+#: data/resources/ui/camera.ui:575
+msgid "3s"
+msgstr "3s"
+
+#. TRANSLATORS this is time for a countdown in seconds
+#: data/resources/ui/camera.ui:580
+msgid "5s"
+msgstr "5s"
+
+#. TRANSLATORS this is time for a countdown in seconds
+#: data/resources/ui/camera.ui:585
+msgid "10s"
+msgstr "10s"
+
+#: data/resources/ui/camera.ui:593
+msgid "_Preferences"
+msgstr "_Nuostatos"
+
+#: data/resources/ui/camera.ui:597
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatūros trumpiniai"
+
+#: data/resources/ui/camera.ui:601
+msgid "_About Camera"
+msgstr "_Apie kamerą"
+
+#: data/resources/ui/camera_controls.ui:17
+msgid "Open Gallery"
+msgstr "Atverti galeriją"
+
+#. Set a fallback tooltip
+#: data/resources/ui/camera_controls.ui:25 src/widgets/shutter_button.rs:71
+#: src/widgets/shutter_button.rs:120
+msgid "Take Picture"
+msgstr "Fotografuoti"
+
+#: data/resources/ui/camera_controls.ui:35
+msgid "Select Camera"
+msgstr "Pasirinkti kamerą"
+
+#: data/resources/ui/camera_controls.ui:48
+msgctxt "Switch between front and back camera button"
+msgid "Switch Camera"
+msgstr "Keisti kamerą"
+
+#: data/resources/ui/gallery.ui:46
+msgid "Gallery Menu"
+msgstr "Galerijos meniu"
+
+#: data/resources/ui/gallery.ui:75
+msgid "Next Image"
+msgstr "Kitas paveikslėlis"
+
+#: data/resources/ui/gallery.ui:89
+msgid "Previous Image"
+msgstr "Ankstesnis paveikslėlis"
+
+#: data/resources/ui/gallery.ui:103 src/widgets/gallery.rs:112
+msgid "Open in Image Viewer"
+msgstr "Atverti paveikslėlių žiūryklę"
+
+#: data/resources/ui/preferences_window.ui:7
+#: data/resources/ui/preferences_window.ui:11
+msgid "General"
+msgstr "Esmė"
+
+#: data/resources/ui/preferences_window.ui:14
+msgid "_Shutter Sound"
+msgstr "_Fotografavimo garsas"
+
+#: data/resources/ui/preferences_window.ui:21
+msgid "_Composition Guidelines"
+msgstr "_Komponavimo gairės"
+
+#: data/resources/ui/preferences_window.ui:30
+msgid "Video Recording"
+msgstr "Filmavimas"
+
+#: data/resources/ui/preferences_window.ui:33
+msgid "_Record Audio"
+msgstr "Į_rašyti garsą"
+
+#: data/resources/ui/qr_bottom_sheet.ui:10
+msgid "Code Detected"
+msgstr "Aptiktas kodas"
+
+#: data/resources/ui/qr_bottom_sheet.ui:13
+msgid "Contents"
+msgstr "Turinys"
+
+#: data/resources/ui/qr_bottom_sheet.ui:22
+msgid "Copy to Clipboard"
+msgstr "Kopijuoti į iškarpinę"
+
+#: data/resources/ui/qr_bottom_sheet.ui:34
+msgid "Open Link"
+msgstr "Atverti saitą"
+
+#: data/resources/ui/shortcuts.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Esmė"
+
+#: data/resources/ui/shortcuts.ui:14
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Rodyti trumpinius"
+
+#: data/resources/ui/shortcuts.ui:20
+msgctxt "shortcut window"
+msgid "Main Menu"
+msgstr "Pagrindinis meniu"
+
+#: data/resources/ui/shortcuts.ui:26
+msgctxt "Shortcut window description"
+msgid "Open Preferences"
+msgstr "Atverti nuostatas"
+
+#: data/resources/ui/shortcuts.ui:32
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Išeiti"
+
+#: data/resources/ui/shortcuts.ui:40
+msgctxt "shortcut window"
+msgid "Camera"
+msgstr "Kamera"
+
+#: data/resources/ui/shortcuts.ui:43
+msgctxt "shortcut window"
+msgid "Picture Mode"
+msgstr "Paveikslėlio veiksena"
+
+#: data/resources/ui/shortcuts.ui:49
+msgctxt "shortcut window"
+msgid "Recording Mode"
+msgstr "Filmavimo veiksena"
+
+#: data/resources/ui/shortcuts.ui:55
+msgctxt "shortcut window"
+msgid "Take Picture or Start Recording"
+msgstr "Fotografuoti ar pradėti filmuoti"
+
+#: data/resources/ui/shortcuts.ui:61
+msgctxt "shortcut window"
+msgid "Show/Hide Composition Guidelines"
+msgstr "Rodyti/slėpti komponavimo gaires"
+
+#: data/resources/ui/shortcuts.ui:69
+msgctxt "shortcut window"
+msgid "Gallery"
+msgstr "Galerija"
+
+#: data/resources/ui/shortcuts.ui:72
+msgctxt "shortcut window"
+msgid "Open/Close Gallery"
+msgstr "Atverti/užverti galeriją"
+
+#: data/resources/ui/shortcuts.ui:78
+msgctxt "shortcut window"
+msgid "Next"
+msgstr "Kitas"
+
+#: data/resources/ui/shortcuts.ui:84
+msgctxt "shortcut window"
+msgid "Previous"
+msgstr "Ankstesnis"
+
+#: data/resources/ui/window.ui:21
+msgid "Gallery"
+msgstr "Galerija"
+
+#. TRANSLATORS This is the image format presented in the preferences
+#. window.
+#: src/enums.rs:27
+msgid "JPEG"
+msgstr "JPEG"
+
+#: src/application.rs:34
+msgid "Enable debug messages"
+msgstr "Įjungti derinimo pranešimus"
+
+#. TRANSLATORS Do NOT translate {date}. This will appear as, e.g. "Photo
+#. from 2023-05-21 11-05-59.12345" and it will be used as a file name.
+#: src/utils.rs:23
+msgid "Photo from {date}"
+msgstr "Nuotrauka iš {date}"
+
+#. TRANSLATORS Do NOT translate {number}. This will appear as, e.g.
+#. "Photo 12345" and it will be used as a file name.
+#: src/utils.rs:28
+msgid "Photo {number}"
+msgstr "Nuotrauka {number}"
+
+#. TRANSLATORS Do NOT translate {date}. This will appear as, e.g.
+#. "Recording from 2023-05-21 11-05-59.12345" and it will be used as a
+#. file name.
+#: src/utils.rs:41
+msgid "Recording from {date}"
+msgstr "Filmuoti nuo {date}"
+
+#. TRANSLATORS Do NOT translate {number}. This will appear as, e.g.
+#. "Recording 12345" and it will be used as a file name.
+#: src/utils.rs:46
+msgid "Recording {number}"
+msgstr "Įrašas {number}"
+
+#: src/utils.rs:136
+msgid "_Copy Picture"
+msgstr "_Kopijuoti paveikslėlį"
+
+#: src/utils.rs:138
+msgid "_Copy Video"
+msgstr "_Kopijuoti vaizdo įrašą"
+
+#: src/utils.rs:140
+msgid "_Delete"
+msgstr "Iš_trinti"
+
+#: src/widgets/camera.rs:599
+msgid "Could not play camera stream"
+msgstr "Nepavyko groti kameros srauto"
+
+#: src/widgets/gallery.rs:114
+msgid "Open in Video Player"
+msgstr "Atverti vaizdo grotuvą"
+
+#: src/widgets/gallery.rs:392
+msgid "Copied to clipboard"
+msgstr "Nukopijuotą į iškarpinę"
+
+#: src/widgets/gallery.rs:433
+msgid "Picture deleted"
+msgstr "Paveikslėlis ištrintas"
+
+#: src/widgets/gallery.rs:435
+msgid "Video deleted"
+msgstr "Vaizdo įrašas ištrintas"
+
+#: src/widgets/qr_screen_bin.rs:50
+msgid "Scan Code"
+msgstr "Skenuoti kodą"
+
+#: src/widgets/shutter_button.rs:82
+msgid "Start Recording"
+msgstr "Pradėti filmuoti"
+
+#: src/widgets/shutter_button.rs:93
+msgid "Stop Recording"
+msgstr "Stabdyti filmavimą"
+
+#: src/widgets/window.rs:105 src/widgets/window.rs:346
+msgid "Could not take picture"
+msgstr "Nepavyko nufotografuoti"
+
+#: src/widgets/window.rs:109 src/widgets/window.rs:350
+msgid "Could not record video"
+msgstr "Nepavyko įrašyti vaizdo"
+
+#: src/widgets/window.rs:301
+msgid "translator-credits"
+msgstr ""
+"Išvertė:\n"
+"Aurimas Černius <aurisc4@gmail.com>"
